@@ -180,7 +180,7 @@ For example:
 
 > "Ndiz'kufika later, I still need to finish my assignment."
 
-This project will investigate how models understand naturally mixed isiXhosa-English communication.
+This project will investigate how models understand naturally mixed IsiXhosa-English communication.
 
 The experiments may cover:
 
@@ -240,7 +240,7 @@ Its language coverage, composition, licence and suitability for the project's ex
 
 **T2X IsiXhosa dataset**
 
-A dataset containing English WebNLG material translated into isiXhosa. It may be useful for exploring data-to-text generation and structured language generation.
+A dataset containing English WebNLG material translated into IsiXhosa. It may be useful for exploring data-to-text generation and structured language generation.
 
 - [T2X on Hugging Face](https://huggingface.co/datasets/uctnlp/t2x)
 
@@ -248,7 +248,7 @@ A dataset containing English WebNLG material translated into isiXhosa. It may be
 
 Research introducing a human-validated synthetic code-switched dataset covering Afrikaans, Sesotho, Yoruba, IsiZulu and English.
 
-Although IsiXhosa is not included in the dataset's language coverage, its methodology may inform the development of isiXhosa code-switching experiments.
+Although IsiXhosa is not included in the dataset's language coverage, its methodology may inform the development of IsiXhosa code-switching experiments.
 
 - [AfroCS-xs research paper](https://aclanthology.org/2025.acl-long.1601.pdf)
 
@@ -325,7 +325,7 @@ Its development illustrates the importance of trusted information, contextual un
 
 It also raises an interesting question for this project:
 
-*How could similar conversational systems become more accessible to students who prefer communicating in isiXhosa?*
+*How could similar conversational systems become more accessible to students who prefer communicating in IsiXhosa?*
 
 A source link for the MoUJi material should be added to this repository's references.
 
@@ -521,13 +521,13 @@ This creates an opportunity to contribute reusable technology to a broader langu
 The following roadmap represents the proposed development sequence. It will be updated as experiments are completed and priorities become clearer.
 
 - [ ] Establish the research and technical foundations.
-- [ ] Review existing isiXhosa and Nguni language models.
+- [ ] Review existing IsiXhosa and Nguni language models.
 - [ ] Inspect available datasets and their licences.
 - [ ] Build an initial tokenisation comparison notebook.
 - [ ] Investigate morphological representation.
 - [ ] Develop an initial code-switching dataset.
 - [ ] Establish baseline language-identification experiments.
-- [ ] Evaluate existing models on isiXhosa understanding tasks.
+- [ ] Evaluate existing models on IsiXhosa understanding tasks.
 - [ ] Investigate commonsense and pragmatic reasoning.
 - [ ] Experiment with adapting suitable pretrained models.
 - [ ] Compare baseline and adapted model performance.
