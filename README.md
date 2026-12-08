@@ -12,7 +12,7 @@
 
 The project focuses on experimenting with existing multilingual and African-language models, evaluating their capabilities, identifying limitations and exploring ways to improve their understanding of IsiXhosa.
 
-Rather than approaching isiXhosa exclusively as a translation problem, this project investigates the underlying linguistic and contextual capabilities that enable AI systems to understand a language.
+Rather than approaching IsiXhosa exclusively as a translation problem, this project investigates the underlying linguistic and contextual capabilities that enable AI systems to understand a language.
 
 Areas of interest include:
 
