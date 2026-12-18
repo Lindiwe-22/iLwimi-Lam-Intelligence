@@ -306,3 +306,44 @@ Whenever a new dataset, model or research resource is considered:
 6. Update the resource status register.
 
 The goal is to maintain a transparent record of where the project's data and research foundations come from.
+## Source register
+
+Status key: **Planned** (decided, not started), **To assess** (candidate, checks pending), **Evaluation only** (licence limits use), **Excluded**.
+
+### Formal and translated text (feeds 01-tokenisation-lab)
+
+| Source | Content | Licence | Natural or translated | Feeds | Status |
+|---|---|---|---|---|---|
+| ZA-Gov Multilingual and Vuk'uzenzele corpora (DSFSI) | Government parallel text, 11 official languages | Data CC-BY-SA 4.0, code MIT | Translated, formal | 01 | To assess |
+| SADiLaR Nguni annotated parallel dataset | ~50,000 tokens per language, morphology, POS and lemma annotation | To verify on SADiLaR repository | Translated, formal | 01 | To assess |
+| NGLUEni | Nguni benchmark datasets and adapted models | To verify per dataset | Mixed | 01, 03 | To assess |
+| SA-Knowledge | South African language resources | To verify | To verify | 01 | To assess |
+| Mzansi Text | South African language text | To verify | To verify | 01 | To assess |
+| MeMaT (via OPUS) | isiXhosa-English medical parallel text | CC-BY unless specified; mobile-xhosa portion CC NC-SA | Translated, medical domain | 01 (supplementary) | To assess |
+| MAFAND-MT (isiXhosa) | News-domain translation, dev and test sets only | CC-BY-NC 4.0 | Translated, news | 03 | Evaluation only |
+
+### Natural text (feeds 02-code-switching and 04-language-evolution)
+
+| Source | Content | Licence or terms | Natural or translated | Feeds | Status |
+|---|---|---|---|---|---|
+| YouTube comments (Data API v3) | Comments on videos with isiXhosa-speaking audiences | Comment authors retain copyright; YouTube API Services terms apply | Natural | 02, 04 | In progress (first pull: 848 comments, 9 videos) |
+| Contributed sentences | Sentences and short exchanges written by isiXhosa speakers | Consent recorded per contributor | Natural, human-authored | 02, 03, 04 | Planned |
+| Spoken Xhosa corpus (CLASP 2023) | Annotated natural speech with regional and social variation | Availability unconfirmed | Natural, spoken | 02 | To assess (contact authors) |
+| Meta Content Library | Public Facebook and Instagram content via application | Access eligibility unverified | Natural | 02, 04 | To assess |
+
+### Excluded
+
+| Source | Reason |
+|---|---|
+| X (Twitter) | No free API access |
+| Bluesky, Mastodon | Expected isiXhosa volume too low; Mastodon instance policies often prohibit research collection |
+| Reddit | Restrictive API access; deferred |
+
+## Handling rules (from README section 9.2)
+
+- Every source gets a row above before any data is downloaded.
+- YouTube pipeline stores comment text, video ID and comment ID only. No author names or channel IDs.
+- Raw pulls live in a gitignored `data/raw/` folder and are never committed. Only aggregate metrics and reviewed, releasable sentences are published.
+- Check YouTube's API data storage and refresh requirements before keeping a corpus long term.
+- Mark every record as natural, translated or synthetic.
+- Non-commercial licences (MAFAND-MT, mobile-xhosa) are kept out of any released model or dataset.
